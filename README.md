@@ -25,11 +25,11 @@ The platform pairs a responsive REST API backend and finite state machine with a
 - [Technology Stack](#technology-stack)
 - [Security & Reliability Design](#security--reliability-design)
 - [API Reference](#api-reference)
-- [Screenshots & Visuals](#screenshots--visuals)
-- [Installation & Setup (macOS)](#installation--setup-macos)
+- [Installation & Setup](#installation--setup)
 - [Configuration & Environment Variables](#configuration--environment-variables)
 - [Automated Testing & Verification](#automated-testing--verification)
 - [Current Limitations & Roadmap](#current-limitations--roadmap)
+- [License](#license)
 
 ---
 
@@ -213,20 +213,7 @@ The interactive Swagger UI is accessible at `http://localhost:8000/docs` and ReD
 
 ---
 
-## Screenshots & Visuals
-
-> *Note: Place your screenshot images in `docs/screenshots/` to display them here.*
-
-| View | Preview Placeholder | Description |
-| :--- | :--- | :--- |
-| **3D Command Center** | `docs/screenshots/dashboard-desktop.png` | Interactive WebGL workflow scene with live task metrics and node selection. |
-| **Mobile Responsiveness** | `docs/screenshots/dashboard-mobile.png` | Optimized 375px mobile view with 2-column workflow selectors and zero overflow. |
-| **Execution Plan Timeline** | `docs/screenshots/tasks-plan.png` | Policy-validated step pipeline with status indicators and approval controls. |
-| **Audit Trail** | `docs/screenshots/audit-history.png` | Chronological audit log with database verification confirmations and error traces. |
-
----
-
-## Installation & Setup (macOS)
+## Installation & Setup
 
 ### Prerequisites
 - **Python**: Version 3.12 or higher (`python3 --version`)
@@ -357,3 +344,9 @@ npm run build
 - [ ] **PostgreSQL Production Configuration**: Provide Docker Compose setup for PostgreSQL and containerized services.
 - [ ] **WebSocket Telemetry**: Stream real-time step execution events to the 3D Command Center.
 - [ ] **Soft Deletion & Recovery**: Add soft deletion flags to maintain historical audit logs even after task removal.
+
+---
+
+## License
+
+[MIT](LICENSE)
